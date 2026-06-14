@@ -1,0 +1,9 @@
+data/*.csv
+*.pyc
+__pycache__/
+.env
+credentials.json
+*.db
+.streamlit/
+venv/
+.venv/
